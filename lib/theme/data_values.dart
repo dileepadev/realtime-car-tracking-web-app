@@ -7,7 +7,7 @@ class DataValues {
 
   static const String appDeveloper = 'Dileepa Bandara';
   static const String appPackage = 'dev.dileepabandara.car_tracking_dashboard';
-  static const String appVersion = '1.0.0';
+  static const String appVersion = '1.1.1';
   static const String appBuildNumber = '1';
 
   // Footer

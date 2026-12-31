@@ -13,10 +13,26 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
-## [v1.1.0] - January 6, 2026
+## [v1.1.1] - 2026-12-31
 
-- **Changed:** Clean re-upload to new GitHub account for migration purposes.
-- **Fixed:** Minor compatibility fixes to ensure the project runs correctly in the current environment.
+### Changed - v1.1.1
+
+- App version now matches the release.
+- Changelog now follows the format of the community-standards repository.
+
+### Fixed - v1.1.1
+
+- README link to the web build pointed to a branch that does not exist.
+
+## [v1.1.0] - 2026-01-06
+
+### Changed - v1.1.0
+
+- Clean re-upload to new GitHub account for migration purposes.
+
+### Fixed - v1.1.0
+
+- Minor compatibility fixes to ensure the project runs correctly in the current environment.
 
 <!-- e.g., -->
 <!-- Unreleased -->
@@ -27,3 +43,4 @@ Changes are organized into the following categories:
 
 [Unreleased]: https://github.com/dileepadev/realtime-car-tracking-web-app/branches
 [v1.1.0]: https://github.com/dileepadev/realtime-car-tracking-web-app/releases/tag/v1.1.0
+[v1.1.1]: https://github.com/dileepadev/realtime-car-tracking-web-app/releases/tag/v1.1.1

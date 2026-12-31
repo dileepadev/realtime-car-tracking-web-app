@@ -41,6 +41,7 @@ Deployed Website: <https://dileepadev.github.io/realtime-car-tracking-web-app/>
 > | Initial release | v0.1.0 | March 16, 2022 |
 > | First release | v1.0.0 | April 25, 2023 |
 > | Feature release 1 | v1.1.0 | January 6, 2026 |
+> | Patch release 1 | v1.1.1 | December 31, 2026 |
 >
 ### 🎉 View all releases
 
@@ -147,7 +148,7 @@ Web Build
 ### Web build
 
 - Download web-build directory from
-  the [web-build](https://github.com/dileepadev/realtime-car-tracking-web-app/tree/web-build) branch.
+  the [1.1.0-demo-web-build](https://github.com/dileepadev/realtime-car-tracking-web-app/tree/1.1.0-demo-web-build) branch.
 - Move the build files to a server such as localhost, GitHub Pages, or any other http/https web
   server.
 - Set up and run the index.html file.
